@@ -1,0 +1,141 @@
+*,*::before,*::after{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;    
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    height:50px;
+    align-items: center;
+    background: rgb(10, 10, 37);
+    border-bottom: .5px aliceblue solid;
+}
+.nav-item{
+    color: rgb(255, 81, 0);
+    font-weight: bold;
+}
+.logo{
+    margin:10px;
+    padding: 10px;
+}
+.profile{
+    display: flex;
+    align-items: center;
+
+    }
+.profile-logo{
+    background-color: rgb(136, 24, 42);
+    color:white;
+    padding: 10px;
+    margin:0px 10px;
+    border-radius: 50%;
+}
+.main{
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(12, 12, 66);
+    height:800px;
+    
+}
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(10, 10, 37);
+    width: 250px;
+    /* padding:20px; */
+
+}
+.main-section,.setting-section{
+    display: flex;
+    flex-direction: column;
+    margin-top:20px
+}
+.main-text,.setting-text{
+    margin: 0px 8px;
+    color:aqua;
+}
+.sidebar-list{
+    list-style: none;
+}
+.sidebar-item{
+    color:grey;
+    padding:10px
+
+}
+.sidebar-item:hover{
+    background-color: rgb(128, 80, 80);
+}
+h3{
+    color: rgb(214, 111, 14);
+    font-size: large;
+    font-weight: bold;
+    margin: 15px;
+}
+.main-display{
+    display: flex;
+    flex-direction: column;
+}
+.card-section{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.card{
+    background-color: rgb(10,10,37);
+    padding:20px;
+    margin: 15px;
+    border-radius: 8%;
+}
+.card-text{
+    color:grey;
+}
+.card-heading{
+    color:white;
+}
+.table-section{
+    background-color: rgb(10, 10, 37);
+    margin: 10px 20px ;
+    padding: 10px;
+    border-radius: 25px;
+}
+.table-header,.table-text,th{
+    color:grey;
+}
+th,td{
+    padding: 10px;
+    width: 25%;
+    border-bottom: 1px grey solid;
+}
+.table-label{
+    padding: 5px;
+    border:1px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+.active-label{
+    color:lightgreen;
+    background-color: rgb(62, 82, 62);
+}
+.pending-label{
+    color:rgb(167, 125, 47);
+    background-color:rgb(121, 99, 58);
+}
+.table-header{
+    display: flex;
+    justify-content: space-evenly;
+}
+.completed-label{
+    color:rgb(61, 138, 209);
+    background-color: rgb(46, 63, 109);
+}
+.disabled-label{
+    color:rgb(238, 42, 42);
+    background-color: rgb(121, 56, 56);
+}
+.start-text{
+    align-self: flex-start;
+}
+.end-label{
+    align-self: flex-end;
+}
